@@ -27,7 +27,6 @@ public class CompactRoadOptimizer extends JFrame {
         createMapPanel();
         createControlPanel();
         createReportPanel();
-
         setVisible(true);
     }
 
